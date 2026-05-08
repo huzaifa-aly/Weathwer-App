@@ -1,6 +1,4 @@
 
----
-
 ## 3️⃣ Weather App
 
 ```markdown
